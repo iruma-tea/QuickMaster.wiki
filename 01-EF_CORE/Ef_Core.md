@@ -12,6 +12,7 @@
 |Microsoft.EntityFrameworkCore.Design|dotnet add package Microsoft.EntityFrameworkCore.Design --version 8.0.7|
 |Microsoft.EntityFrameworkCore.Tools|dotnet add package Microsoft.EntityFrameworkCore.Tools --version 8.0.7|
 |Microsoft.VisualStudio.Web.CodeGeneration.Design|dotnet add package Microsoft.VisualStudio.Web.CodeGeneration.Design --version 8.0.3|
+|Microsoft.EntityFrameworkCore.SqlServer|dotnet add package Microsoft.EntityFrameworkCore.SqlServer --version 8.0.7|
 
 ### 1.2.2. Mariadbの準備
 1. データベースの作成
